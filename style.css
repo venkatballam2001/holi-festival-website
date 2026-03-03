@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto";
+}
+
+/* Navbar */
+.custom-navbar {
+    background-color: #1f0145;
+}
+
+.navbar-brand {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-link {
+    font-size: 18px;
+    margin-left: 20px;
+}
+
+.book-now-btn {
+    background-color: #ff4d7e;
+    color: #fff;
+    padding: 8px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+.book-now-btn:hover {
+    opacity: 0.8;
+}
+
+/* Hero Section */
+.hero-section {
+    background-color: #1f0145;
+    min-height: 100vh;
+    color: white;
+}
+
+.heading-1 {
+    font-size: 22px;
+}
+
+.heading-2 {
+    color: #ff4d7e;
+    font-size: 70px;
+    font-weight: bold;
+}
+
+.heading-3 {
+    font-size: 40px;
+}
+
+.heading-4 {
+    font-size: 18px;
+    margin-bottom: 0;
+}
+
+.heading-5 {
+    font-size: 18px;
+}
+
+/* Image */
+.holi-image {
+    border-radius: 20px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Enter Button */
+.enter-btn {
+    background-color: #ff4d7e;
+    color: #fff;
+    padding: 10px 40px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
